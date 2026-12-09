@@ -57,15 +57,6 @@ export default class WalletAccountTonGasless extends WalletAccountReadOnlyTonGas
   }
 
   /**
-   * The derivation path's index of this account.
-   *
-   * @type {number}
-   */
-  get index () {
-    return this._tonAccount.index
-  }
-
-  /**
    * The derivation path of this account (see [BIP-44](https://github.com/bitcoin/bips/blob/master/bip-0044.mediawiki)).
    *
    * @type {string}
