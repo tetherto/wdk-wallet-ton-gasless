@@ -29,7 +29,6 @@ const PUBLIC_KEY = 'f2ade24192b5a0fba669da730d105088a3a848519f43b27f24bdd8395eb2
 const PRIVATE_KEY = '904a9fec5f3e5bea8f1b4c5180828843e6acd58c198967fd56b4159b44b5a68ef2ade24192b5a0fba669da730d105088a3a848519f43b27f24bdd8395eb26b8f'
 
 const ACCOUNT = {
-  index: 0,
   path: "m/44'/607'/0'/0/0",
   address: 'UQAvTZZjLwb1qnnuP1szbILyQyZT2zpSRX_Bw-fh4O9QojNi',
   keyPair: {
@@ -138,7 +137,6 @@ describe('WalletAccountTonGasless', () => {
         }
       })
 
-      expect(account.index).toBe(ACCOUNT.index)
       expect(account.path).toBe(ACCOUNT.path)
       expect(account.keyPair).toEqual({
         privateKey: new Uint8Array(ACCOUNT.keyPair.privateKey),
@@ -155,7 +153,6 @@ describe('WalletAccountTonGasless', () => {
         }
       })
 
-      expect(account.index).toBe(ACCOUNT.index)
       expect(account.path).toBe(ACCOUNT.path)
       expect(account.keyPair).toEqual({
         privateKey: new Uint8Array(ACCOUNT.keyPair.privateKey),
